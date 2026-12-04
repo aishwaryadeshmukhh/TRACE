@@ -1,0 +1,493 @@
+{
+  "model": "adni_no_logmem_delayed",
+  "n_patients": 439,
+  "R_bound": 26.033430536099992,
+  "bound_max_ratio": 0.018292026196374895,
+  "bound_violations": 0,
+  "first": {
+    "trace": {
+      "max": {
+        "mean": 0.0431630577747151,
+        "lo": 0.03992074701458168,
+        "hi": 0.046335769542469186,
+        "n_patients": 439
+      },
+      "mean": {
+        "mean": 0.007854944530535677,
+        "lo": 0.007335015514108732,
+        "hi": 0.008388032721583257,
+        "n_patients": 439
+      },
+      "trace_minus_method": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      }
+    },
+    "chain": {
+      "max": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "mean": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "trace_minus_method": {
+        "mean": 0.0431630577747151,
+        "lo": 0.03992074701458168,
+        "hi": 0.046335769542469186,
+        "n_patients": 439
+      }
+    },
+    "fixed_first": {
+      "max": {
+        "mean": 0.3408038525103273,
+        "lo": 0.32535505357626165,
+        "hi": 0.3565203367612671,
+        "n_patients": 439
+      },
+      "mean": {
+        "mean": 0.05841673484233137,
+        "lo": 0.0559579762567649,
+        "hi": 0.060940922454352855,
+        "n_patients": 439
+      },
+      "trace_minus_method": {
+        "mean": -0.2976407947356122,
+        "lo": -0.31192819761849466,
+        "hi": -0.2839052432866888,
+        "n_patients": 439
+      }
+    },
+    "fixed_last": {
+      "max": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "mean": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "trace_minus_method": {
+        "mean": 0.0431630577747151,
+        "lo": 0.03992074701458168,
+        "hi": 0.046335769542469186,
+        "n_patients": 439
+      }
+    },
+    "direct": {
+      "max": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "mean": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "trace_minus_method": {
+        "mean": 0.0431630577747151,
+        "lo": 0.03992074701458168,
+        "hi": 0.046335769542469186,
+        "n_patients": 439
+      }
+    },
+    "population": {
+      "max": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "mean": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "trace_minus_method": {
+        "mean": 0.0431630577747151,
+        "lo": 0.03992074701458168,
+        "hi": 0.046335769542469186,
+        "n_patients": 439
+      }
+    },
+    "path_dep": {
+      "max": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "mean": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "trace_minus_method": {
+        "mean": 0.0431630577747151,
+        "lo": 0.03992074701458168,
+        "hi": 0.046335769542469186,
+        "n_patients": 439
+      }
+    },
+    "ar1": {
+      "max": {
+        "mean": NaN,
+        "lo": NaN,
+        "hi": NaN,
+        "n_patients": 0
+      },
+      "mean": {
+        "mean": NaN,
+        "lo": NaN,
+        "hi": NaN,
+        "n_patients": 0
+      },
+      "trace_minus_method": {
+        "mean": NaN,
+        "lo": NaN,
+        "hi": NaN,
+        "n_patients": 0
+      }
+    }
+  },
+  "intermediate": {
+    "trace": {
+      "max": {
+        "mean": 0.04260677807696685,
+        "lo": 0.03934832041065285,
+        "hi": 0.045729599057379534,
+        "n_patients": 439
+      },
+      "mean": {
+        "mean": 0.007355223518556417,
+        "lo": 0.006854388886122017,
+        "hi": 0.007873757060704801,
+        "n_patients": 439
+      },
+      "trace_minus_method": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      }
+    },
+    "chain": {
+      "max": {
+        "mean": 0.15820595104650564,
+        "lo": 0.14936191911884936,
+        "hi": 0.16728973695764354,
+        "n_patients": 439
+      },
+      "mean": {
+        "mean": 0.02562548829371509,
+        "lo": 0.02427052734632394,
+        "hi": 0.02699919840182662,
+        "n_patients": 439
+      },
+      "trace_minus_method": {
+        "mean": -0.1155991729695388,
+        "lo": -0.12252726433490799,
+        "hi": -0.10947200044708787,
+        "n_patients": 439
+      }
+    },
+    "fixed_first": {
+      "max": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "mean": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "trace_minus_method": {
+        "mean": 0.04260677807696685,
+        "lo": 0.03934832041065285,
+        "hi": 0.045729599057379534,
+        "n_patients": 439
+      }
+    },
+    "fixed_last": {
+      "max": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "mean": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "trace_minus_method": {
+        "mean": 0.04260677807696685,
+        "lo": 0.03934832041065285,
+        "hi": 0.045729599057379534,
+        "n_patients": 439
+      }
+    },
+    "direct": {
+      "max": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "mean": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "trace_minus_method": {
+        "mean": 0.04260677807696685,
+        "lo": 0.03934832041065285,
+        "hi": 0.045729599057379534,
+        "n_patients": 439
+      }
+    },
+    "population": {
+      "max": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "mean": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "trace_minus_method": {
+        "mean": 0.04260677807696685,
+        "lo": 0.03934832041065285,
+        "hi": 0.045729599057379534,
+        "n_patients": 439
+      }
+    },
+    "path_dep": {
+      "max": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "mean": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "trace_minus_method": {
+        "mean": 0.04260677807696685,
+        "lo": 0.03934832041065285,
+        "hi": 0.045729599057379534,
+        "n_patients": 439
+      }
+    },
+    "ar1": {
+      "max": {
+        "mean": NaN,
+        "lo": NaN,
+        "hi": NaN,
+        "n_patients": 0
+      },
+      "mean": {
+        "mean": NaN,
+        "lo": NaN,
+        "hi": NaN,
+        "n_patients": 0
+      },
+      "trace_minus_method": {
+        "mean": NaN,
+        "lo": NaN,
+        "hi": NaN,
+        "n_patients": 0
+      }
+    }
+  },
+  "last": {
+    "trace": {
+      "max": {
+        "mean": 0.04055150207859924,
+        "lo": 0.0374007626005598,
+        "hi": 0.043700878446996584,
+        "n_patients": 439
+      },
+      "mean": {
+        "mean": 0.007127603087248035,
+        "lo": 0.006638793747822275,
+        "hi": 0.00766747943264342,
+        "n_patients": 439
+      },
+      "trace_minus_method": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      }
+    },
+    "chain": {
+      "max": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "mean": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "trace_minus_method": {
+        "mean": 0.04055150207859924,
+        "lo": 0.0374007626005598,
+        "hi": 0.043700878446996584,
+        "n_patients": 439
+      }
+    },
+    "fixed_first": {
+      "max": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "mean": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "trace_minus_method": {
+        "mean": 0.04055150207859924,
+        "lo": 0.0374007626005598,
+        "hi": 0.043700878446996584,
+        "n_patients": 439
+      }
+    },
+    "fixed_last": {
+      "max": {
+        "mean": 0.345049766313049,
+        "lo": 0.3185663588274201,
+        "hi": 0.3718254087595351,
+        "n_patients": 439
+      },
+      "mean": {
+        "mean": 0.058262310515712304,
+        "lo": 0.05380505945967379,
+        "hi": 0.06259549383212128,
+        "n_patients": 439
+      },
+      "trace_minus_method": {
+        "mean": -0.30449826423444976,
+        "lo": -0.329163172398495,
+        "hi": -0.28039760764463056,
+        "n_patients": 439
+      }
+    },
+    "direct": {
+      "max": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "mean": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "trace_minus_method": {
+        "mean": 0.04055150207859924,
+        "lo": 0.0374007626005598,
+        "hi": 0.043700878446996584,
+        "n_patients": 439
+      }
+    },
+    "population": {
+      "max": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "mean": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "trace_minus_method": {
+        "mean": 0.04055150207859924,
+        "lo": 0.0374007626005598,
+        "hi": 0.043700878446996584,
+        "n_patients": 439
+      }
+    },
+    "path_dep": {
+      "max": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "mean": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 439
+      },
+      "trace_minus_method": {
+        "mean": 0.04055150207859924,
+        "lo": 0.0374007626005598,
+        "hi": 0.043700878446996584,
+        "n_patients": 439
+      }
+    },
+    "ar1": {
+      "max": {
+        "mean": NaN,
+        "lo": NaN,
+        "hi": NaN,
+        "n_patients": 0
+      },
+      "mean": {
+        "mean": NaN,
+        "lo": NaN,
+        "hi": NaN,
+        "n_patients": 0
+      },
+      "trace_minus_method": {
+        "mean": NaN,
+        "lo": NaN,
+        "hi": NaN,
+        "n_patients": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "ppmi": {
+    "trace": {
+      "n_pairs": 11049,
+      "max": 7.877690055835274e-08,
+      "mean_of_patient_means": 1.1994123703838518e-08
+    },
+    "direct": {
+      "n_pairs": 11049,
+      "max": 1.217056251334725e-07,
+      "mean_of_patient_means": 1.2564033291496625e-08
+    },
+    "chain": {
+      "n_pairs": 11049,
+      "max": 1.0286453289154451e-07,
+      "mean_of_patient_means": 1.3826554791968972e-08
+    },
+    "fixed_first": {
+      "n_pairs": 11049,
+      "max": 1.0666258276614826e-07,
+      "mean_of_patient_means": 1.7243971306634297e-08
+    },
+    "fixed_last": {
+      "n_pairs": 11049,
+      "max": 1.068626716005383e-07,
+      "mean_of_patient_means": 1.5740498556616283e-08
+    },
+    "population": {
+      "n_pairs": 11049,
+      "max": 6.344092984278404e-08,
+      "mean_of_patient_means": 1.223383155966813e-08
+    },
+    "path_dep": {
+      "n_pairs": 11049,
+      "max": 1.3842716271028621e-06,
+      "mean_of_patient_means": 1.9042047976183006e-07
+    },
+    "ar1": {
+      "n_pairs": 9755,
+      "max": 6.537357362322256,
+      "mean_of_patient_means": 1.4505363155752304
+    },
+    "ar1_mc_noise": {
+      "n_values": 6864,
+      "mean_abs": 0.003241012686808357,
+      "p95_abs": 0.012633093175645609
+    }
+  },
+  "adni": {
+    "trace": {
+      "n_pairs": 25407,
+      "max": 6.483896797249145e-08,
+      "mean_of_patient_means": 9.785381673449773e-09
+    },
+    "direct": {
+      "n_pairs": 25407,
+      "max": 1.1421434464864433e-07,
+      "mean_of_patient_means": 1.1067690859322339e-08
+    },
+    "chain": {
+      "n_pairs": 25407,
+      "max": 1.0670191841199994e-07,
+      "mean_of_patient_means": 1.3087585176122258e-08
+    },
+    "fixed_first": {
+      "n_pairs": 25407,
+      "max": 9.052382665686309e-08,
+      "mean_of_patient_means": 1.1500135616203685e-08
+    },
+    "fixed_last": {
+      "n_pairs": 25407,
+      "max": 8.56489350553602e-08,
+      "mean_of_patient_means": 1.2198773750067328e-08
+    },
+    "population": {
+      "n_pairs": 25407,
+      "max": 7.369427557080144e-08,
+      "mean_of_patient_means": 9.028825909438563e-09
+    },
+    "path_dep": {
+      "n_pairs": 25407,
+      "max": 3.40508995577693e-06,
+      "mean_of_patient_means": 4.004733084232125e-07
+    },
+    "ar1": {
+      "n_pairs": 21398,
+      "max": 10.732686804168932,
+      "mean_of_patient_means": 1.958456452829773
+    },
+    "ar1_mc_noise": {
+      "n_values": 27780,
+      "mean_abs": 0.0071852032192568135,
+      "p95_abs": 0.04052140013502342
+    }
+  }
+}

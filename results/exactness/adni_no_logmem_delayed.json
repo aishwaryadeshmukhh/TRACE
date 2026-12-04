@@ -1,0 +1,52 @@
+{
+  "model": "adni_no_logmem_delayed",
+  "shap_version": "0.49.1",
+  "xgboost_version": "3.1.2",
+  "n_patients": 475,
+  "n_visits": 4484,
+  "G1_pair_max": 5.7761404548273276e-08,
+  "G1_trajectory_max": 4.3023192120017484e-08,
+  "G1_pair_max_xgb_float32": 6.365124136209488e-06,
+  "G1_trajectory_max_xgb_float32": 4.940317012369633e-06,
+  "xgb_float32_predict_vs_exact_max": 5.373800377128646e-06,
+  "G2_triple_max": 8.881784197001252e-16,
+  "G2_closed_vs_lstsq_max": 3.9968028886505635e-15,
+  "G2_closed_vs_background_max": 0.0,
+  "G3_constant_feature_max": 0.0,
+  "G3_constant_feature_cases": 2842,
+  "G3_unused_feature_max": 0.0,
+  "G3_unused_features": 0,
+  "F_diagonal_from_treeshap_max": 0.0,
+  "G4_max_k": 12,
+  "G4_pairs": 2000,
+  "G4_eligible_pairs": 19940,
+  "G4_pairs_by_nan_category": {
+    "nan_ref": 1063,
+    "nan_expl": 1222,
+    "nan_both": 2000,
+    "no_nan": 0
+  },
+  "G4_available_by_nan_category": {
+    "nan_ref": 8135,
+    "nan_expl": 10754,
+    "nan_both": 19940,
+    "no_nan": 0
+  },
+  "G4_k_median": 11.0,
+  "G4_k_max": 12,
+  "G4_max": 4.583845536032527e-06,
+  "G4_max_by_nan_category": {
+    "nan_ref": 4.583845536032527e-06,
+    "nan_expl": 3.7555000993449994e-06,
+    "nan_both": 4.583845536032527e-06,
+    "no_nan": 0.0
+  },
+  "G4_antisymmetry_max": 0.0,
+  "checks": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PASS",
+    "G4": "PASS"
+  },
+  "seconds": 145.3
+}

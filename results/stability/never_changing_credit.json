@@ -1,0 +1,290 @@
+{
+  "ppmi": {
+    "trace": {
+      "share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 88
+      },
+      "max_abs": 0.0,
+      "patients": 88
+    },
+    "chain": {
+      "share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 88
+      },
+      "max_abs": 0.0,
+      "patients": 88
+    },
+    "direct": {
+      "share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 88
+      },
+      "max_abs": 0.0,
+      "patients": 88
+    },
+    "fixed_first": {
+      "share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 88
+      },
+      "max_abs": 0.0,
+      "patients": 88
+    },
+    "fixed_last": {
+      "share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 88
+      },
+      "max_abs": 0.0,
+      "patients": 88
+    },
+    "population": {
+      "share": {
+        "mean": 0.028825476229219434,
+        "lo": 0.02514570789365261,
+        "hi": 0.03299729424583969,
+        "n_patients": 88
+      },
+      "max_abs": 0.4347584067261778,
+      "patients": 88
+    },
+    "path_dep": {
+      "share": {
+        "mean": 0.029368015953381968,
+        "lo": 0.02570490259095095,
+        "hi": 0.033490803216541694,
+        "n_patients": 88
+      },
+      "max_abs": 0.4084112048149109,
+      "patients": 88
+    }
+  },
+  "adni": {
+    "trace": {
+      "share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 475
+      },
+      "max_abs": 0.0,
+      "patients": 475
+    },
+    "chain": {
+      "share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 475
+      },
+      "max_abs": 0.0,
+      "patients": 475
+    },
+    "direct": {
+      "share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 475
+      },
+      "max_abs": 0.0,
+      "patients": 475
+    },
+    "fixed_first": {
+      "share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 475
+      },
+      "max_abs": 0.0,
+      "patients": 475
+    },
+    "fixed_last": {
+      "share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 475
+      },
+      "max_abs": 0.0,
+      "patients": 475
+    },
+    "population": {
+      "share": {
+        "mean": 0.03649751261439479,
+        "lo": 0.034637772608416856,
+        "hi": 0.038707375759257416,
+        "n_patients": 475
+      },
+      "max_abs": 0.3843116673543118,
+      "patients": 475
+    },
+    "path_dep": {
+      "share": {
+        "mean": 0.031024845020943565,
+        "lo": 0.029602046411533498,
+        "hi": 0.03260844688779233,
+        "n_patients": 475
+      },
+      "max_abs": 0.36677086353302,
+      "patients": 475
+    }
+  },
+  "adni_no_logmem_delayed": {
+    "trace": {
+      "share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 475
+      },
+      "max_abs": 0.0,
+      "patients": 475
+    },
+    "chain": {
+      "share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 475
+      },
+      "max_abs": 0.0,
+      "patients": 475
+    },
+    "direct": {
+      "share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 475
+      },
+      "max_abs": 0.0,
+      "patients": 475
+    },
+    "fixed_first": {
+      "share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 475
+      },
+      "max_abs": 0.0,
+      "patients": 475
+    },
+    "fixed_last": {
+      "share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 475
+      },
+      "max_abs": 0.0,
+      "patients": 475
+    },
+    "population": {
+      "share": {
+        "mean": 0.036602045726875324,
+        "lo": 0.03470921701808067,
+        "hi": 0.03865236101213259,
+        "n_patients": 475
+      },
+      "max_abs": 0.5535869311229326,
+      "patients": 475
+    },
+    "path_dep": {
+      "share": {
+        "mean": 0.028898846586479954,
+        "lo": 0.02756573178641204,
+        "hi": 0.03041543922850274,
+        "n_patients": 475
+      },
+      "max_abs": 0.4624243378639221,
+      "patients": 475
+    }
+  },
+  "adni_no_logmem": {
+    "trace": {
+      "share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 475
+      },
+      "max_abs": 0.0,
+      "patients": 475
+    },
+    "chain": {
+      "share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 475
+      },
+      "max_abs": 0.0,
+      "patients": 475
+    },
+    "direct": {
+      "share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 475
+      },
+      "max_abs": 0.0,
+      "patients": 475
+    },
+    "fixed_first": {
+      "share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 475
+      },
+      "max_abs": 0.0,
+      "patients": 475
+    },
+    "fixed_last": {
+      "share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_patients": 475
+      },
+      "max_abs": 0.0,
+      "patients": 475
+    },
+    "population": {
+      "share": {
+        "mean": 0.04346589827978077,
+        "lo": 0.041767574905760954,
+        "hi": 0.04520931251599384,
+        "n_patients": 475
+      },
+      "max_abs": 0.5453270913590678,
+      "patients": 475
+    },
+    "path_dep": {
+      "share": {
+        "mean": 0.03664550548321322,
+        "lo": 0.035105180733199966,
+        "hi": 0.03814999317019982,
+        "n_patients": 475
+      },
+      "max_abs": 0.5388327836990356,
+      "patients": 475
+    }
+  }
+}

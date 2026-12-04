@@ -1,0 +1,52 @@
+{
+  "SCOPA_AUT_TOTAL": {
+    "items_in_form": 25,
+    "items_listed": 25,
+    "visits_with_total": 4623,
+    "rebuilt_total_mismatches": 0,
+    "share_with_any_item_not_summed": 1.0,
+    "share_with_a_blank_item": 0.781527146874324,
+    "share_with_not_applicable_code": 0.4079601990049751,
+    "share_with_blank_over_20pct_of_items": 0.0008652390222799049
+  },
+  "GDS_TOTAL": {
+    "items_in_form": 15,
+    "items_listed": 15,
+    "visits_with_total": 4615,
+    "rebuilt_total_mismatches": 0,
+    "share_with_any_item_not_summed": 0.0032502708559046588,
+    "share_with_a_blank_item": 0.0032502708559046588,
+    "share_with_not_applicable_code": 0.0,
+    "share_with_blank_over_20pct_of_items": 0.0004333694474539545
+  },
+  "STAI_TOTAL": {
+    "items_in_form": 40,
+    "items_listed": 40,
+    "visits_with_total": 4607,
+    "rebuilt_total_mismatches": 0,
+    "share_with_any_item_not_summed": 0.006511829824180595,
+    "share_with_a_blank_item": 0.006511829824180595,
+    "share_with_not_applicable_code": 0.0,
+    "share_with_blank_over_20pct_of_items": 0.0010853049706967658
+  },
+  "ESS_TOTAL": {
+    "items_in_form": 8,
+    "items_listed": 8,
+    "visits_with_total": 4629,
+    "rebuilt_total_mismatches": 0,
+    "share_with_any_item_not_summed": 0.0019442644199611147,
+    "share_with_a_blank_item": 0.0019442644199611147,
+    "share_with_not_applicable_code": 0.0,
+    "share_with_blank_over_20pct_of_items": 0.0
+  },
+  "RBDSQ_TOTAL": {
+    "items_in_form": 12,
+    "items_listed": 12,
+    "visits_with_total": 4631,
+    "rebuilt_total_mismatches": 0,
+    "share_with_any_item_not_summed": 0.0021593608291945584,
+    "share_with_a_blank_item": 0.0021593608291945584,
+    "share_with_not_applicable_code": 0.0,
+    "share_with_blank_over_20pct_of_items": 0.0
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "ppmi": {
+    "development": {
+      "patients": 351,
+      "visits": 5540,
+      "visits_per_patient": {
+        "median": 17.0,
+        "q1": 13.0,
+        "q3": 19.0,
+        "n": 351
+      },
+      "follow_up_months": {
+        "median": 84.0,
+        "q1": 72.0,
+        "q3": 96.0,
+        "n": 351
+      },
+      "baseline_age": {
+        "mean": 60.74928774928775,
+        "sd": 9.311332162161687,
+        "n": 351
+      },
+      "sex_code_counts": {
+        "1.0": 210,
+        "0.0": 141
+      },
+      "visit_labels": {
+        "TD": 2405,
+        "PIGD": 1597,
+        "nan": 1032,
+        "INDETERMINATE": 506
+      },
+      "baseline_years_since_diagnosis": {
+        "median": 0.7501711156741958,
+        "q1": 0.2518822724161533,
+        "q3": 2.584531143052704,
+        "n": 351
+      }
+    },
+    "locked_test": {
+      "patients": 88,
+      "visits": 1382,
+      "visits_per_patient": {
+        "median": 17.0,
+        "q1": 11.0,
+        "q3": 20.0,
+        "n": 88
+      },
+      "follow_up_months": {
+        "median": 87.0,
+        "q1": 66.0,
+        "q3": 96.0,
+        "n": 88
+      },
+      "baseline_age": {
+        "mean": 60.80909090909092,
+        "sd": 9.161760062341537,
+        "n": 88
+      },
+      "sex_code_counts": {
+        "1.0": 50,
+        "0.0": 38
+      },
+      "visit_labels": {
+        "TD": 611,
+        "PIGD": 407,
+        "nan": 252,
+        "INDETERMINATE": 112
+      },
+      "baseline_years_since_diagnosis": {
+        "median": 0.7898699520876112,
+        "q1": 0.3114305270362765,
+        "q3": 2.001368925393566,
+        "n": 88
+      }
+    },
+    "analysis_set": {
+      "patients": 88,
+      "visits": 1382,
+      "visits_per_patient": {
+        "median": 17.0,
+        "q1": 11.0,
+        "q3": 20.0,
+        "n": 88
+      },
+      "follow_up_months": {
+        "median": 87.0,
+        "q1": 66.0,
+        "q3": 96.0,
+        "n": 88
+      },
+      "baseline_age": {
+        "mean": 60.80909090909092,
+        "sd": 9.161760062341537,
+        "n": 88
+      },
+      "sex_code_counts": {
+        "1.0": 50,
+        "0.0": 38
+      },
+      "visit_labels": {
+        "TD": 611,
+        "PIGD": 407,
+        "nan": 252,
+        "INDETERMINATE": 112
+      },
+      "baseline_years_since_diagnosis": {
+        "median": 0.7898699520876112,
+        "q1": 0.3114305270362765,
+        "q3": 2.001368925393566,
+        "n": 88
+      }
+    }
+  },
+  "adni": {
+    "development": {
+      "patients": 3576,
+      "visits": 19306,
+      "visits_per_patient": {
+        "median": 3.0,
+        "q1": 1.0,
+        "q3": 8.0,
+        "n": 3576
+      },
+      "follow_up_months": {
+        "median": 18.0,
+        "q1": 0.0,
+        "q3": 54.0,
+        "n": 3576
+      },
+      "baseline_age": {
+        "mean": 71.6261407123933,
+        "sd": 7.771531484910039,
+        "n": 3397
+      },
+      "sex_code_counts": {
+        "0.0": 1797,
+        "1.0": 1624,
+        "nan": 155
+      },
+      "visit_labels": {
+        "nan": 7872,
+        "MCI": 4686,
+        "CN": 4547,
+        "Dementia": 2201
+      },
+      "education_years": {
+        "mean": 16.07339988256019,
+        "sd": 2.7192493797442228,
+        "n": 3406
+      }
+    },
+    "locked_test": {
+      "patients": 894,
+      "visits": 4996,
+      "visits_per_patient": {
+        "median": 3.0,
+        "q1": 1.0,
+        "q3": 8.0,
+        "n": 894
+      },
+      "follow_up_months": {
+        "median": 24.0,
+        "q1": 0.0,
+        "q3": 54.0,
+        "n": 894
+      },
+      "baseline_age": {
+        "mean": 71.76061320754717,
+        "sd": 7.694307412995748,
+        "n": 848
+      },
+      "sex_code_counts": {
+        "0.0": 429,
+        "1.0": 427,
+        "nan": 38
+      },
+      "visit_labels": {
+        "nan": 2094,
+        "MCI": 1217,
+        "CN": 1105,
+        "Dementia": 580
+      },
+      "education_years": {
+        "mean": 15.963615023474178,
+        "sd": 2.773441287547513,
+        "n": 852
+      }
+    },
+    "analysis_set": {
+      "patients": 475,
+      "visits": 4484,
+      "visits_per_patient": {
+        "median": 8.0,
+        "q1": 5.0,
+        "q3": 12.0,
+        "n": 475
+      },
+      "follow_up_months": {
+        "median": 54.0,
+        "q1": 36.0,
+        "q3": 96.0,
+        "n": 475
+      },
+      "baseline_age": {
+        "mean": 72.82494529540482,
+        "sd": 7.1803208804733964,
+        "n": 457
+      },
+      "sex_code_counts": {
+        "1.0": 246,
+        "0.0": 211,
+        "nan": 18
+      },
+      "visit_labels": {
+        "nan": 1894,
+        "MCI": 1114,
+        "CN": 938,
+        "Dementia": 538
+      },
+      "education_years": {
+        "mean": 16.052747252747253,
+        "sd": 2.7126454023978006,
+        "n": 455
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+# PPMI and ADNI data are under data use agreements and must never be committed
+data/raw/
+data/processed/
+data/interim/*
+!data/interim/.gitkeep
+
+# trained models and per-patient arrays (derived from the restricted data)
+models/
+results/cache/
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

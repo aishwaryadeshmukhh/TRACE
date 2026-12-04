@@ -1,0 +1,23 @@
+{
+  "n_backgrounds": 3,
+  "background_size": 500,
+  "recompute_check_max_abs": 0.0,
+  "change_top_cause_differs_across_any_background": {
+    "mean": 0.025439863241194807,
+    "lo": 0.02169117874735491,
+    "hi": 0.029593095738313674,
+    "n_patients": 88
+  },
+  "change_top_cause_differs_between_two_backgrounds": {
+    "mean": 0.017048715555025917,
+    "lo": 0.014515108082757426,
+    "hi": 0.019917945338532923,
+    "n_patients": 88
+  },
+  "visit_top_cause_differs_across_any_background": {
+    "mean": 0.11447042535911098,
+    "lo": 0.09462377917573131,
+    "hi": 0.13604361404883192,
+    "n_patients": 88
+  }
+}

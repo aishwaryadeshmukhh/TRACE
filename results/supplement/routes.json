@@ -1,0 +1,158 @@
+{
+  "ppmi": {
+    "n_triples": 58770,
+    "top_cause_differs": {
+      "mean": 0.24521156377941844,
+      "lo": 0.22597761674398054,
+      "hi": 0.2636101573900188,
+      "n_patients": 88
+    },
+    "relative_l1_gap": {
+      "mean": 0.3302987936150718,
+      "lo": 0.29905805292961324,
+      "hi": 0.3806621154442957,
+      "n_patients": 88
+    },
+    "reference_choice": {
+      "pairs_with_more_than_one_top_cause": {
+        "mean": 0.7125756694441301,
+        "lo": 0.6819234818242328,
+        "hi": 0.7447289326315042,
+        "n_patients": 88
+      },
+      "mean_number_of_distinct_top_causes": {
+        "mean": 2.1525471471185593,
+        "median": 2.125062656641604
+      },
+      "first_vs_last_reference_top_cause_differs": {
+        "mean": 0.4040507883024053,
+        "lo": 0.3767099198369651,
+        "hi": 0.4310100794018324,
+        "n_patients": 88
+      }
+    },
+    "top_cause_differs_from_direct_all_pairs": {
+      "trace": {
+        "mean": 0.1688977237193021,
+        "lo": 0.1564852995306793,
+        "hi": 0.18034051746493257,
+        "n_patients": 88
+      },
+      "chain": {
+        "mean": 0.2601159507279113,
+        "lo": 0.2407009057702249,
+        "hi": 0.2781777837891868,
+        "n_patients": 88
+      },
+      "fixed_first": {
+        "mean": 0.2540419469719951,
+        "lo": 0.2362017229395568,
+        "hi": 0.2733510175837742,
+        "n_patients": 88
+      },
+      "fixed_last": {
+        "mean": 0.2805740411458368,
+        "lo": 0.25653801046781116,
+        "hi": 0.3027456058508602,
+        "n_patients": 88
+      },
+      "population": {
+        "mean": 0.24844441174160659,
+        "lo": 0.22855183422362055,
+        "hi": 0.26880379058362774,
+        "n_patients": 88
+      },
+      "path_dep": {
+        "mean": 0.2691370691389563,
+        "lo": 0.2503739891248907,
+        "hi": 0.286458043023225,
+        "n_patients": 88
+      },
+      "ar1": {
+        "mean": 0.6557310544271764,
+        "lo": 0.6321619549858595,
+        "hi": 0.6781510499297876,
+        "n_patients": 88
+      }
+    },
+    "note": "patient means; TRACE is exactly 0 on the route measures by construction"
+  },
+  "adni": {
+    "n_triples": 111427,
+    "top_cause_differs": {
+      "mean": 0.13385599994277952,
+      "lo": 0.11977272304310022,
+      "hi": 0.14877111913218855,
+      "n_patients": 475
+    },
+    "relative_l1_gap": {
+      "mean": 0.38566345106591715,
+      "lo": 0.33300316759803655,
+      "hi": 0.45080734327105493,
+      "n_patients": 475
+    },
+    "reference_choice": {
+      "pairs_with_more_than_one_top_cause": {
+        "mean": 0.35349736627786116,
+        "lo": 0.3344807976929415,
+        "hi": 0.371946432831108,
+        "n_patients": 475
+      },
+      "mean_number_of_distinct_top_causes": {
+        "mean": 1.41795556156759,
+        "median": 1.3928571428571428
+      },
+      "first_vs_last_reference_top_cause_differs": {
+        "mean": 0.19414977422109042,
+        "lo": 0.18030989374035958,
+        "hi": 0.2083836097236912,
+        "n_patients": 475
+      }
+    },
+    "top_cause_differs_from_direct_all_pairs": {
+      "trace": {
+        "mean": 0.0647351467178884,
+        "lo": 0.05712024349132846,
+        "hi": 0.07308139749203033,
+        "n_patients": 475
+      },
+      "chain": {
+        "mean": 0.1303152851176897,
+        "lo": 0.12074218644693306,
+        "hi": 0.13955037719297134,
+        "n_patients": 475
+      },
+      "fixed_first": {
+        "mean": 0.15811783426551984,
+        "lo": 0.14689152814930376,
+        "hi": 0.16963034835834115,
+        "n_patients": 475
+      },
+      "fixed_last": {
+        "mean": 0.07727262723491808,
+        "lo": 0.06974571544627838,
+        "hi": 0.08517045933368798,
+        "n_patients": 475
+      },
+      "population": {
+        "mean": 0.11910809805677884,
+        "lo": 0.1087829765761158,
+        "hi": 0.130066951603201,
+        "n_patients": 475
+      },
+      "path_dep": {
+        "mean": 0.12317856918822692,
+        "lo": 0.11125052553425936,
+        "hi": 0.13543121598205465,
+        "n_patients": 475
+      },
+      "ar1": {
+        "mean": 0.5695774400335553,
+        "lo": 0.5454290495382387,
+        "hi": 0.5946377735890833,
+        "n_patients": 462
+      }
+    },
+    "note": "patient means; TRACE is exactly 0 on the route measures by construction"
+  }
+}

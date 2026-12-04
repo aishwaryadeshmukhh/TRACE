@@ -1,0 +1,38 @@
+# Settings read by the experiment code.
+
+seeds:
+  global: 2026            # sampling: brute-force pair sample, population background, bootstrap
+  model: 42               # XGBoost random_state (see trace_explain/model.py)
+  retrain_seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]   # the 10 retrained models used as a noise yardstick
+
+# Exactness checks. These were fixed before running and have not been changed since.
+tolerances:
+  add_up: 1.0e-5
+  consistency: 1.0e-5
+  zero: 1.0e-6
+  brute_force: 1.0e-5
+  between_identity: 1.0e-5
+
+# Brute-force Shapley check: enumerate all 2^k hybrids for pairs with at most k differing inputs.
+g4:
+  min_pairs_per_cohort: 2000
+  max_k: 12
+  max_k_overrides:
+    ppmi: 13              # PPMI has only 1,488 pairs with k <= 12, so we allow 13 there
+
+min_visits: 3
+k_values: [1, 2, 3, 4, 5]
+n_bootstrap: 1000
+n_background_population: 500
+faithfulness_eps: 0.05    # pairs whose score changes by less than this (log-odds) are skipped
+
+# Both models are trained with balanced weights and classify at probability 0.5, i.e. margin 0.
+decision_threshold_margin: 0.0
+
+cohorts:
+  ppmi: {task: "TD vs PIGD (positive = PIGD)", model: ppmi}
+  adni:
+    task: "CN vs dementia (positive = dementia)"
+    main_model: adni
+    variants: [adni_no_logmem_delayed, adni_no_logmem]
+    sensitivity_full: adni_full

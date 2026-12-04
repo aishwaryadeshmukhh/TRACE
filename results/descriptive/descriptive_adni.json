@@ -1,0 +1,217 @@
+{
+  "model": "adni",
+  "flips": {
+    "n_model_flips": 1032,
+    "n_up": 469,
+    "n_down": 563,
+    "label_pairs_both_labelled": 496,
+    "label_flips": 1,
+    "label_flips_also_model_flips": 0,
+    "mean_share_by_feature": {
+      "LOGMEM_DELAYED": 0.18918072162992317,
+      "CATEGORY_FLUENCY_ANIMALS": 0.15899423754035424,
+      "WEIGHT_KG": 0.14132490700019473,
+      "NPI_TOTAL": 0.10729125333945146,
+      "TRAILS_B_SEC": 0.07366713219968438,
+      "BOSTON_NAMING": 0.06379077816841727,
+      "LOGMEM_IMMEDIATE": 0.0614266433572515,
+      "GDS_TOTAL": 0.05886667307323202,
+      "TRAILS_A_SEC": 0.02769281249101192,
+      "PULSE": 0.02312545114883153,
+      "ECOG_PARTNER_TOTAL": 0.02193494375933451,
+      "BP_DIASTOLIC": 0.0177126121431527,
+      "DIGIT_SPAN": 0.01637479175911326,
+      "BP_SYSTOLIC": 0.016087177349344894,
+      "MOCA_TOTAL": 0.011243843666555129,
+      "AGE_AT_VISIT": 0.007355041055462548,
+      "ECOG_PATIENT_TOTAL": 0.003930980318684723,
+      "HANDED": 0.0,
+      "EDUCATION_YEARS": 0.0,
+      "SEX": 0.0
+    },
+    "mean_share_by_group": {
+      "demographic_static": 0.0,
+      "time": 0.007355041055462548,
+      "vitals_body": 0.19825014764152385,
+      "mood_behaviour": 0.16615792641268348,
+      "cognitive_tests": 0.602370960812311,
+      "function_daily_living": 0.025865924078019232
+    },
+    "mean_signed_credit_up_by_group": {
+      "demographic_static": 0.0,
+      "time": 0.00929990540225359,
+      "vitals_body": 1.0821083738037722,
+      "mood_behaviour": 0.4487296953985941,
+      "cognitive_tests": 3.122206812631155,
+      "function_daily_living": 0.12094635209967275
+    },
+    "mean_signed_credit_down_by_group": {
+      "demographic_static": 0.0,
+      "time": 0.00854705278069229,
+      "vitals_body": -1.2397189920245266,
+      "mood_behaviour": -0.31517990010687247,
+      "cognitive_tests": -3.174810306780176,
+      "function_daily_living": -0.09825419470700696
+    }
+  },
+  "measurement": {
+    "share_abs_u_from_missingness_differences": 0.8836113695039427,
+    "note": "share of sum |u_j(t)| contributed by comparisons where feature j's recorded/missing status differs (the two parts are not sign-separated, so the |.| shares are indicative)",
+    "by_phase": {
+      "ADNI1": {
+        "share": 0.8750078888915042,
+        "visits": 1262
+      },
+      "ADNI2": {
+        "share": 0.9170801397490378,
+        "visits": 2067
+      },
+      "ADNI3": {
+        "share": 0.8399224038199491,
+        "visits": 673
+      },
+      "ADNI4": {
+        "share": 0.8189640173203377,
+        "visits": 318
+      },
+      "ADNIGO": {
+        "share": 0.8822491800370666,
+        "visits": 164
+      }
+    }
+  },
+  "within_between": {
+    "identity_max_error": 5.933103608413148e-08,
+    "identity_tolerance": 1e-05,
+    "identity_pass": true,
+    "share_within": 0.4848227210092207,
+    "by_feature": {
+      "LOGMEM_DELAYED": {
+        "mean_abs_within_u": 0.7412102877091352,
+        "mean_abs_between_b": 0.7195772470840434,
+        "within_patient_sd_of_b": 0.1355736535302151
+      },
+      "WEIGHT_KG": {
+        "mean_abs_within_u": 0.4730465174063171,
+        "mean_abs_between_b": 0.39501968056962,
+        "within_patient_sd_of_b": 0.0834712765656716
+      },
+      "TRAILS_B_SEC": {
+        "mean_abs_within_u": 0.42250830671038225,
+        "mean_abs_between_b": 0.3907611491147675,
+        "within_patient_sd_of_b": 0.07112987552383103
+      },
+      "CATEGORY_FLUENCY_ANIMALS": {
+        "mean_abs_within_u": 0.42794374864631846,
+        "mean_abs_between_b": 0.3793251997400569,
+        "within_patient_sd_of_b": 0.09886586714786463
+      },
+      "NPI_TOTAL": {
+        "mean_abs_within_u": 0.43801549984422655,
+        "mean_abs_between_b": 0.31839473396260065,
+        "within_patient_sd_of_b": 0.11175830288711493
+      },
+      "MOCA_TOTAL": {
+        "mean_abs_within_u": 0.18927443203414676,
+        "mean_abs_between_b": 0.3614323329130572,
+        "within_patient_sd_of_b": 0.056669193126201056
+      },
+      "ECOG_PARTNER_TOTAL": {
+        "mean_abs_within_u": 0.19549875248812576,
+        "mean_abs_between_b": 0.24584733498669084,
+        "within_patient_sd_of_b": 0.048622360454540436
+      },
+      "LOGMEM_IMMEDIATE": {
+        "mean_abs_within_u": 0.17430031141807148,
+        "mean_abs_between_b": 0.17734203697421294,
+        "within_patient_sd_of_b": 0.056848585556914875
+      },
+      "BOSTON_NAMING": {
+        "mean_abs_within_u": 0.15181297013533313,
+        "mean_abs_between_b": 0.15989895826316028,
+        "within_patient_sd_of_b": 0.046794419373745594
+      },
+      "GDS_TOTAL": {
+        "mean_abs_within_u": 0.1903952963618315,
+        "mean_abs_between_b": 0.12043831083599436,
+        "within_patient_sd_of_b": 0.05095063494055056
+      },
+      "SEX": {
+        "mean_abs_within_u": 0.0,
+        "mean_abs_between_b": 0.23582247467429562,
+        "within_patient_sd_of_b": 0.02737357343884638
+      },
+      "TRAILS_A_SEC": {
+        "mean_abs_within_u": 0.10827804564634273,
+        "mean_abs_between_b": 0.09661234559319196,
+        "within_patient_sd_of_b": 0.03377937791842053
+      },
+      "DIGIT_SPAN": {
+        "mean_abs_within_u": 0.06579186810408232,
+        "mean_abs_between_b": 0.13158571761700308,
+        "within_patient_sd_of_b": 0.024768981807111144
+      },
+      "AGE_AT_VISIT": {
+        "mean_abs_within_u": 0.04596394122370799,
+        "mean_abs_between_b": 0.09889605205734628,
+        "within_patient_sd_of_b": 0.07834671137127683
+      },
+      "PULSE": {
+        "mean_abs_within_u": 0.0780210664722522,
+        "mean_abs_between_b": 0.06315260873609022,
+        "within_patient_sd_of_b": 0.023888048665890647
+      },
+      "BP_DIASTOLIC": {
+        "mean_abs_within_u": 0.0670209632429224,
+        "mean_abs_between_b": 0.04702431542044909,
+        "within_patient_sd_of_b": 0.025671258178353168
+      },
+      "ECOG_PATIENT_TOTAL": {
+        "mean_abs_within_u": 0.04847575484507379,
+        "mean_abs_between_b": 0.05509092141009771,
+        "within_patient_sd_of_b": 0.0060147153303527654
+      },
+      "BP_SYSTOLIC": {
+        "mean_abs_within_u": 0.05862880527547534,
+        "mean_abs_between_b": 0.033939325083076705,
+        "within_patient_sd_of_b": 0.02134652211829902
+      },
+      "EDUCATION_YEARS": {
+        "mean_abs_within_u": 0.0,
+        "mean_abs_between_b": 0.0626099608333526,
+        "within_patient_sd_of_b": 0.031764131859326764
+      },
+      "HANDED": {
+        "mean_abs_within_u": 0.0,
+        "mean_abs_between_b": 0.02610236299459399,
+        "within_patient_sd_of_b": 0.011070236872380639
+      }
+    },
+    "by_group": {
+      "demographic_static": {
+        "mean_abs_within_u": 0.0,
+        "mean_abs_between_b": 0.3245347985022422
+      },
+      "time": {
+        "mean_abs_within_u": 0.04596394122370799,
+        "mean_abs_between_b": 0.09889605205734628
+      },
+      "vitals_body": {
+        "mean_abs_within_u": 0.676717352396967,
+        "mean_abs_between_b": 0.539135929809236
+      },
+      "mood_behaviour": {
+        "mean_abs_within_u": 0.6284107962060581,
+        "mean_abs_between_b": 0.43883304479859503
+      },
+      "cognitive_tests": {
+        "mean_abs_within_u": 2.2811199704038123,
+        "mean_abs_between_b": 2.4165349872994932
+      },
+      "function_daily_living": {
+        "mean_abs_within_u": 0.24397450733319956,
+        "mean_abs_between_b": 0.30093825639678856
+      }
+    }
+  }
+}
